@@ -60,4 +60,4 @@ consumer protection rights of the country where you live.
 ## 9. Contact us
 
 **SOWISH TECHNOLOGIES**
-Email: **[your contact email]**
+Email: **digitaldragon2121@gmail.com**
