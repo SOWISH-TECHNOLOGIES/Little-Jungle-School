@@ -101,4 +101,4 @@ update this policy before the change takes effect.
 If you have questions about this policy or the app, please contact:
 
 **SOWISH TECHNOLOGIES**
-Email: **[your contact email]**
+Email: **digitaldragon2121@gmail.com**
